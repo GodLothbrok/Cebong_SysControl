@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_pixel_guard"
+        android:icon="@drawable/ic_nav_pixel"
+        android:title="@string/nav_pixel_guard" />
+    <item
+        android:id="@+id/nav_hz_analyzer"
+        android:icon="@drawable/ic_nav_hz"
+        android:title="@string/nav_hz_analyzer" />
+    <item
+        android:id="@+id/nav_network"
+        android:icon="@drawable/ic_nav_network"
+        android:title="@string/nav_network" />
+    <item
+        android:id="@+id/nav_ram"
+        android:icon="@drawable/ic_ram_tadpole"
+        android:title="@string/nav_ram" />
+</menu>

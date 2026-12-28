@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cebong Syscontrol</string>
+    <string name="accessibility_service_desc">Menampilkan overlay rotasi piksel di atas layar atau Status Bar &amp; Navigation Bar untuk mencegah burn-in layar AMOLED.</string>
+    <string name="nav_pixel_guard">Pixel Guard</string>
+    <string name="nav_hz_analyzer">Hz Analyzer</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_ram">RAM</string>
+</resources>
