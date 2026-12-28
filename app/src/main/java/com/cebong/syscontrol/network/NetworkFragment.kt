@@ -112,7 +112,7 @@ class NetworkFragment : Fragment() {
             setTextColor(cText)
         })
         root.addView(TextView(ctx).apply {
-            text = "Membuka menu tersembunyi untuk "Set Preferred Network Type" (4G LTE Only / 5G NR Only)."
+            text = "Membuka menu tersembunyi untuk \"Set Preferred Network Type\" (4G LTE Only / 5G NR Only)."
             textSize = 13f
             setTextColor(cDim)
             setPadding(0, dp(4), 0, dp(14))
@@ -140,8 +140,7 @@ class NetworkFragment : Fragment() {
 
     private fun appendLog(msg: String, color: Int) {
         val start = logBuf.length
-        logBuf.append(msg).append('
-')
+        logBuf.append(msg).append('\n')
         logBuf.setSpan(
             ForegroundColorSpan(color),
             start,
