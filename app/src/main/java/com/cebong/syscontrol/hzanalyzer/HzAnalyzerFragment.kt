@@ -181,8 +181,7 @@ class HzAnalyzerFragment : Fragment() {
         val ok = allowed() && wifi.startScan()
         render()
         if (allowed() && !ok) {
-            status.append("
-Pemindaian baru ditunda Android (batas 4x per 2 menit) atau WiFi mati.")
+            status.append("\nPemindaian baru ditunda Android (batas 4x per 2 menit) atau WiFi mati.")
         }
     }
 
@@ -234,11 +233,8 @@ Pemindaian baru ditunda Android (batas 4x per 2 menit) atau WiFi mati.")
             }
         }
         chart.show(band, aps)
-        details.text = aps.joinToString("
-
-") {
-            "${it.name}${if (it.mine) "  [terhubung]" else ""}
-" +
+        details.text = aps.joinToString("\n\n") {
+            "${it.name}${if (it.mine) "  [terhubung]" else ""}\n" +
                 "kanal ${band.channel(it.freq)} · ${it.freq} MHz · ${it.width} MHz · ${it.level} dBm"
         }
     }
